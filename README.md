@@ -1,0 +1,137 @@
+# FATOs Website
+
+Official website for **FATOs**, an independent Minecraft mod studio. The site is
+plain HTML, CSS and JavaScript with no build step and no runtime dependencies;
+fonts and images are hosted locally.
+
+English is the default language and Spanish is available from the header
+switcher.
+
+## Pages
+
+- `index.html` — home
+- `projects.html` — project list and comparison table
+- `mods/aethertune.html` — AetherTune page
+- `mods/motioncraft.html` — MotionCraft page
+- `about.html`, `team.html`, `history.html` — studio pages
+- `legal/terms.html`, `legal/privacy.html`, `legal/notice.html`, `legal/licenses.html` — legal pages
+
+## Preview
+
+Open `index.html` directly, or start a local server:
+
+```bash
+python3 -m http.server 8000
+# http://localhost:8000
+```
+
+## Project layout
+
+```
+index.html
+projects.html
+about.html
+team.html
+history.html
+mods/
+  aethertune.html
+  motioncraft.html
+legal/
+  terms.html
+  privacy.html
+  notice.html
+  licenses.html
+assets/
+  css/styles.css
+  js/data.js
+  js/i18n.js
+  js/main.js
+  fonts/
+  img/
+Logotipo-Fatos.png
+MatttLogo.jpg
+BriosLogo.jpg
+RAMsLogo.jpg
+```
+
+The four logo files in the root are the original assets and are not used by the
+pages.
+
+## Content and translations
+
+- **`assets/js/data.js`** — projects, team, links and download lists.
+- **`assets/js/i18n.js`** — interface copy and legal texts in `en` and `es`.
+- **`assets/js/main.js`** — language switcher, dynamic sections, navigation and lightbox.
+- **`assets/css/styles.css`** — styles.
+
+Every key added to one language in `i18n.js` should also be added to the other.
+The selected language is stored in `localStorage` under `fatos-lang`, and
+`?lang=es` or `?lang=en` overrides it. Static HTML elements are translated
+through `data-i18n` and its variants (`data-i18n-html`, `data-i18n-aria`,
+`data-i18n-title`, `data-i18n-alt`, `data-i18n-content`, `data-i18n-label`).
+
+### Mod data
+
+AetherTune figures were taken from the Modrinth API on 2026-12-15 (1,726
+downloads, 5 followers, 21 version files). When they change, update
+`downloads`, `followers`, `publishedVersions`, `firstPublished`, `updated`,
+`latestVersion` and `syncedAt` in `data.js`.
+
+MotionCraft's Modrinth page was not public on that date, so its entry has
+`status: 'unavailable'`, `statusNote` set and null statistics. To publish it:
+
+1. Check the final Modrinth URL and update `mods.motioncraft.modrinth`,
+   `links.motioncraft` and the link in `legal/licenses.html` if the slug changed.
+2. Set `status: 'available'` and `statusNote: null`.
+3. Fill in `downloads`, `followers`, `publishedVersions`, `latestVersion`,
+   `updated` and `firstPublished`.
+4. Update `syncedAt`.
+
+MotionCraft's source is at `https://github.com/Matttdiscord/motioncraft`. The
+page's open-source section is built from `mods.motioncraft.github`,
+`mods.motioncraft.openSource` and `mods.motioncraft.openSourceCode`.
+
+### Direct downloads
+
+Both mods have an empty `downloadsList: []`. Add entries like this when direct
+files are available:
+
+```js
+downloadsList: [
+  {
+    label: 'AetherTune 1.1.0-26.4',
+    mc: '26.4',
+    loader: 'Fabric + NeoForge',
+    file: 'aethertune-1.1.0-26.4.jar',
+    size: '1.2 MB',
+    url: 'https://example.com/aethertune.jar',
+    primary: true,
+    buttonLabel: 'Download for 26.4'
+  }
+]
+```
+
+Once the list has an item, the mod page shows a download table instead of the
+placeholder notice. All fields except `url` are optional.
+
+### Legal pages
+
+The legal texts are under `legal` in `i18n.js`. Update `legal.common.updated`
+when changing them. They cover the site as it works now: no accounts, forms,
+analytics or cookies. If analytics, embeds or forms are added later, update the
+Privacy Policy and Terms as well.
+
+## Deployment
+
+Everything is relative, so the folder works from a domain root, a subfolder or
+GitHub Pages. For GitHub Pages, push the contents of this folder to the
+repository and serve the `main` branch from the root.
+
+## Credits
+
+- AetherTune and MotionCraft are released under the MIT licence.
+- Bricolage Grotesque and Instrument Sans are licensed under the SIL Open Font
+  License 1.1; the licence texts are in `assets/fonts/`.
+- Interface icons are inline SVG in `assets/js/main.js`.
+- Minecraft is a trademark of Mojang Synergies AB. FATOs is not affiliated with
+  Mojang or Microsoft.

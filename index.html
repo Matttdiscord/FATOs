@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home.title">FATOs</title>
+  <meta name="description" content="" data-i18n-content="meta.home.desc">
+  <meta name="theme-color" content="#7202B0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FATOs">
+  <meta property="og:title" content="FATOs" data-i18n-content="meta.home.title">
+  <meta property="og:description" content="" data-i18n-content="meta.home.desc">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="./assets/img/brand/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/img/brand/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/img/brand/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="./assets/img/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body data-page="home" data-root="./">
+  <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" aria-label="FATOs — Home" data-i18n-aria="nav.brand">
+        <img src="./assets/img/brand/logo-purple.png" alt="FATOs" width="900" height="439">
+      </a>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation" data-i18n-aria="nav.primary">
+        <a href="./index.html" data-i18n="nav.home" aria-current="page">Home</a>
+        <a href="./projects.html" data-i18n="nav.projects">Projects</a>
+        <a href="./about.html" data-i18n="nav.about">About</a>
+        <a href="./team.html" data-i18n="nav.team">Team</a>
+        <a href="./history.html" data-i18n="nav.history">History</a>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Choose a language" data-i18n-aria="nav.language">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true" aria-label="EN — English" data-i18n-aria="nav.langEn">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false" aria-label="ES — Español" data-i18n-aria="nav.langEs">ES</button>
+        </div>
+        <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu" data-i18n-aria="nav.openMenu"></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <span class="pill"><span class="pill__dot" aria-hidden="true"></span><span data-i18n="home.hero.badge">Independent Minecraft mod studio</span></span>
+          <h1 class="hero__title" data-i18n-html="home.hero.titleHtml">Tuned to run <span class="hl hl--purple">lighter.</span><br>Crafted to feel <span class="hl hl--lime">alive.</span></h1>
+          <p class="hero__lead" data-i18n="home.hero.lead">FATOs is an independent Minecraft studio crafting performance mods, player animations and the tooling behind them.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary btn--lg" href="projects.html"><span data-i18n="home.hero.ctaMods">Explore our mods</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost btn--lg" href="about.html" data-i18n="home.hero.ctaAbout">Meet the studio</a>
+          </div>
+          <ul class="hero__points">
+            <li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span data-i18n="home.hero.point1">Fabric &amp; NeoForge</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span data-i18n="home.hero.point2">Minecraft 1.20 – 26.4</span></li>
+            <li><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7"/></svg><span data-i18n="home.hero.point3">MIT-licensed mods</span></li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="stage" role="img" aria-label="A card with the FATOs logo surrounded by our two projects: AetherTune and MotionCraft" data-i18n-aria="home.hero.stageAria">
+            <div class="stage__card">
+              <img src="assets/img/brand/logo-white.png" alt="FATOs" width="900" height="439">
+              <span class="stage__pill"><img src="assets/img/team/brios.webp" alt="" width="40" height="40" loading="lazy"><span data-i18n="home.hero.briosPill">Brios · In-house AI</span></span>
+            </div>
+            <a class="float-card float-card--at" href="mods/aethertune.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/mods/aethertune/icon.webp" alt="" width="56" height="56" loading="lazy">
+              <span class="float-card__body"><strong>AetherTune</strong><span data-i18n="home.hero.atTag">Sodium optimizer</span></span>
+              <span class="float-card__status float-card__status--on"><span class="dot"></span><span data-i18n="home.hero.atStatus">Available</span></span>
+            </a>
+            <a class="float-card float-card--mc" href="mods/motioncraft.html" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/mods/motioncraft/icon.webp" alt="" width="56" height="56" loading="lazy">
+              <span class="float-card__body"><strong>MotionCraft</strong><span data-i18n="home.hero.mcTag">Player animations</span></span>
+              <span class="float-card__status float-card__status--soon"><span class="dot"></span><span data-i18n="home.hero.mcStatus">Pending release</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+          <div class="marquee__group"><span class="marquee__item"><span data-i18n="home.marquee.performance">Performance</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.animation">Animation</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.ai">Ai</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.versions">Versions</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.fabric">Fabric</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.neoforge">Neoforge</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.since">Since</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span></div>
+          <div class="marquee__group" aria-hidden="true"><span class="marquee__item"><span data-i18n="home.marquee.performance">Performance</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.animation">Animation</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.ai">Ai</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.versions">Versions</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.fabric">Fabric</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.neoforge">Neoforge</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span><span class="marquee__item"><span data-i18n="home.marquee.since">Since</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 2.8 2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.3l6.1-.9z" fill="currentColor" stroke="none"/></svg></span></div>
+      </div>
+    </div>
+
+    <section class="section" id="what">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow" data-i18n="home.what.eyebrow">What we do</span>
+            <h2 data-i18n="home.what.title">Fewer things, done properly.</h2>
+          </div>
+          <p class="lead" data-i18n="home.what.lead">We would rather ship two mods we are proud of than ten we cannot stand behind.</p>
+        </header>
+        <div class="bento">
+          <article class="bento-card bento-card--feature reveal">
+            <span class="bento-card__tag" data-i18n="home.what.c1Tag">Performance</span>
+            <span class="bento-card__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 3 7.5 12 12l9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg></span>
+            <h3 data-i18n="home.what.c1Title">Mods that make Minecraft run lighter</h3>
+            <p data-i18n="home.what.c1Text">Optimization that understands your hardware.</p>
+            <div class="bento-card__foot">
+              <span class="bento-card__meta" data-i18n="home.what.c1Meta">Sodium · RAM profiles · AUTO</span>
+              <a class="arrow-link" href="mods/aethertune.html"><span data-i18n="home.what.c1Link">Explore AetherTune</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="bento-card bento-card--dark reveal" style="--reveal-delay:80ms">
+            <span class="bento-card__tag" data-i18n="home.what.c2Tag">Animation</span>
+            <span class="bento-card__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l2.5-7 5 14 2.5-7h4"/></svg></span>
+            <h3 data-i18n="home.what.c2Title">Movement that makes the player feel alive</h3>
+            <p data-i18n="home.what.c2Text">Contextual animations that respond to what you do.</p>
+            <div class="bento-card__foot">
+              <span class="bento-card__meta" data-i18n="home.what.c2Meta">Emotes · Combat · Custom clips</span>
+              <a class="arrow-link arrow-link--light" href="mods/motioncraft.html"><span data-i18n="home.what.c2Link">Explore MotionCraft</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="bento-card bento-card--lilac reveal" style="--reveal-delay:120ms">
+            <span class="bento-card__tag" data-i18n="home.what.c3Tag">In-house AI</span>
+            <span class="bento-card__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 15.5l.8 2.1 2.2.9-2.2.9-.8 2.1-.8-2.1-2.2-.9 2.2-.9z"/></svg></span>
+            <h3 data-i18n="home.what.c3Title">Automation that keeps quality high</h3>
+            <p data-i18n="home.what.c3Text">Brios, our own AI, helps automate updates.</p>
+            <div class="bento-card__foot">
+              <span class="bento-card__meta" data-i18n="home.what.c3Meta">Updates · Bug hunting · Testing</span>
+              <a class="arrow-link" href="about.html#brios"><span data-i18n="home.what.c3Link">Meet Brios</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+          <article class="bento-card bento-card--paper reveal" style="--reveal-delay:160ms">
+            <span class="bento-card__tag" data-i18n="home.what.c4Tag">Version care</span>
+            <span class="bento-card__icon"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 0 1-14.2 5"/><path d="M4 12A8 8 0 0 1 18.2 7"/><path d="M18.5 3.5V7H15"/><path d="M5.5 20.5V17H9"/></svg></span>
+            <h3 data-i18n="home.what.c4Title">Support that follows Minecraft</h3>
+            <p data-i18n="home.what.c4Text">We keep our mods in step with new Minecraft releases and loaders.</p>
+            <div class="bento-card__foot">
+              <span class="bento-card__meta" data-i18n="home.what.c4Meta">Fabric &amp; NeoForge · 1.20 → 26.4</span>
+              <a class="arrow-link" href="projects.html"><span data-i18n="home.what.c4Link">View projects</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="projects">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow" data-i18n="home.projects.eyebrow">Projects</span>
+            <h2 data-i18n="home.projects.title">In the workshop right now.</h2>
+          </div>
+          <div class="section-head__side">
+            <p class="lead" data-i18n="home.projects.lead">Two projects, one standard.</p>
+            <a class="arrow-link" href="projects.html"><span data-i18n="home.projects.viewAll">All project details</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </header>
+        <div class="project-grid" data-render="home-projects">
+          <noscript><p style="padding:24px;text-align:center">This page uses JavaScript to show its content. Please enable JavaScript. · Esta página usa JavaScript para mostrar su contenido. Activa JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" aria-label="FATOs in numbers">
+      <div class="container">
+        <div class="stats-grid" data-render="stats"></div>
+        <p class="stats-note" data-render="stats-note"></p>
+      </div>
+    </section>
+
+    <section class="section" id="brios">
+      <div class="container">
+        <div class="brios-panel reveal">
+          <div class="brios-panel__copy">
+            <span class="eyebrow eyebrow--lime" data-i18n="home.brios.eyebrow">In-house AI</span>
+            <h2 data-i18n="home.brios.title">Meet Brios, the third head of the studio.</h2>
+            <p data-i18n="home.brios.p1">Brios is FATOs' own AI and one of the most important pieces of the studio.</p>
+            <p data-i18n="home.brios.p2">What began as a small helper for AetherTune grew into a system we plan to adapt to more mods.</p>
+            <div class="chip-row">
+              <span class="chip chip--glass" data-i18n="home.brios.chip1">Automated updates</span>
+              <span class="chip chip--glass" data-i18n="home.brios.chip2">Bug detection</span>
+              <span class="chip chip--glass" data-i18n="home.brios.chip3">Improvement ideas</span>
+              <span class="chip chip--glass" data-i18n="home.brios.chip4">Testing support</span>
+            </div>
+            <div class="btn-row">
+              <a class="btn btn--lime" href="about.html#brios"><span data-i18n="home.brios.cta">More about Brios</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+          <div class="brios-panel__visual">
+            <img src="assets/img/team/brios-wide.webp" alt="Brios, the FATOs in-house AI, represented as a glowing violet orb" data-i18n-alt="home.brios.imgAlt" width="1200" height="900" loading="lazy">
+            <span class="brios-panel__tag"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3.5l1.9 5.1 5.1 1.9-5.1 1.9L12 17.5l-1.9-5.1L5 10.5l5.1-1.9z"/><path d="M18.5 15.5l.8 2.1 2.2.9-2.2.9-.8 2.1-.8-2.1-2.2-.9 2.2-.9z"/></svg><span data-i18n="home.brios.tag">Third head of the team</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="team">
+      <div class="container">
+        <header class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow" data-i18n="home.team.eyebrow">Team</span>
+            <h2 data-i18n="home.team.title">The people behind the mods.</h2>
+          </div>
+          <div class="section-head__side">
+            <p class="lead" data-i18n="home.team.lead">Two developers and an in-house AI.</p>
+            <a class="arrow-link" href="team.html"><span data-i18n="home.team.viewAll">Meet the team</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </header>
+        <div class="member-grid" data-render="home-team">
+          <noscript><p style="padding:24px;text-align:center">This page uses JavaScript to show its content. Please enable JavaScript. · Esta página usa JavaScript para mostrar su contenido. Activa JavaScript.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="follow">
+      <div class="container">
+        <div class="cta-panel reveal">
+          <span class="eyebrow eyebrow--lime" data-i18n="home.cta.eyebrow">Follow the journey</span>
+          <h2 data-i18n="home.cta.title">See what we're building next.</h2>
+          <p data-i18n="home.cta.text">Every AetherTune and MotionCraft release lands on Modrinth first.</p>
+          <div class="btn-row">
+            <a class="btn btn--lime btn--lg" href="https://modrinth.com/organization/fatos" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></svg><span data-i18n="home.cta.modrinth">FATOs on Modrinth</span><span class="sr-only" data-i18n="common.newTab">(opens in a new tab)</span></a>
+            <a class="btn btn--outline-light btn--lg" href="history.html"><span data-i18n="home.cta.story">Read our story</span><svg class="icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="./assets/img/brand/logo-white.png" alt="FATOs" width="900" height="439" loading="lazy">
+          <p class="footer-tagline" data-i18n="footer.tagline">Tuned to run lighter. Crafted to feel alive.</p>
+          <p class="footer-desc" data-i18n="footer.desc">An independent Minecraft mod studio building performance tools, player animations and the intelligence behind them.</p>
+        </div>
+        <nav class="footer-col" aria-label="Mods and Modrinth links" data-i18n-aria="footer.navMods">
+          <h2 class="footer-col__title" data-i18n="footer.colMods">Mods &amp; Modrinth</h2>
+          <ul>
+            <li><a href="https://modrinth.com/organization/fatos" target="_blank" rel="noopener noreferrer" data-i18n="footer.org">FATOs on Modrinth</a></li>
+            <li><a href="https://modrinth.com/mod/aethertune" target="_blank" rel="noopener noreferrer">AetherTune</a></li>
+            <li><a href="https://modrinth.com/mod/motioncraft-a" target="_blank" rel="noopener noreferrer">MotionCraft</a></li>
+            <li><a href="https://github.com/Matttdiscord/motioncraft" target="_blank" rel="noopener noreferrer" data-i18n="footer.motioncraftGithub">MotionCraft on GitHub</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Studio pages" data-i18n-aria="footer.navStudio">
+          <h2 class="footer-col__title" data-i18n="footer.colStudio">Studio</h2>
+          <ul>
+            <li><a href="./index.html" data-i18n="nav.home">Home</a></li>
+            <li><a href="./projects.html" data-i18n="nav.projects">Projects</a></li>
+            <li><a href="./about.html" data-i18n="nav.about">About</a></li>
+            <li><a href="./team.html" data-i18n="nav.team">Team</a></li>
+            <li><a href="./history.html" data-i18n="nav.history">History</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-col" aria-label="Legal pages" data-i18n-aria="footer.navLegal">
+          <h2 class="footer-col__title" data-i18n="footer.colLegal">Legal</h2>
+          <ul>
+            <li><a href="./legal/terms.html" data-i18n="footer.legalTerms">Terms &amp; Conditions</a></li>
+            <li><a href="./legal/privacy.html" data-i18n="footer.legalPrivacy">Privacy Policy</a></li>
+            <li><a href="./legal/notice.html" data-i18n="footer.legalNotice">Legal Notice</a></li>
+            <li><a href="./legal/licenses.html" data-i18n="footer.legalLicenses">Licenses &amp; Attributions</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer.rights">© 2026 FATOs. All rights reserved.</p>
+        <p data-i18n="footer.disclaimer">Minecraft is a trademark of Mojang Synergies AB. FATOs is not affiliated with Mojang or Microsoft.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/data.js" defer></script>
+  <script src="./assets/js/i18n.js" defer></script>
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
