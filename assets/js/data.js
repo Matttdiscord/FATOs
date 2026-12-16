@@ -20,7 +20,8 @@ window.FATOS_DATA = {
     modrinthOrg: 'https://modrinth.com/organization/fatos',
     aethertune: 'https://modrinth.com/mod/aethertune',
     motioncraft: 'https://modrinth.com/mod/motioncraft-a',
-    motioncraftGithub: 'https://github.com/Matttdiscord/motioncraft'
+    motioncraftGithub: 'https://github.com/Matttdiscord/motioncraft',
+    discord: 'https://discord.gg/9Kqh7qkwQQ'
   },
 
   mods: {

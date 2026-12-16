@@ -91,6 +91,14 @@ MotionCraft's source is at `https://github.com/Matttdiscord/motioncraft`. The
 page's open-source section is built from `mods.motioncraft.github`,
 `mods.motioncraft.openSource` and `mods.motioncraft.openSourceCode`.
 
+### Support
+
+Support is handled through the FATOs Discord server:
+`https://discord.gg/9Kqh7qkwQQ`. The invite is stored in `links.discord`
+(`data.js`) and linked from the footer, the home CTA, the download cards on mod
+pages and the contact block of the legal pages. If the invite changes, update
+`links.discord` and search the HTML files and `i18n.js` for the old URL.
+
 ### Direct downloads
 
 Both mods have an empty `downloadsList: []`. Add entries like this when direct

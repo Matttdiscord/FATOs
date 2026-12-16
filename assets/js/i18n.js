@@ -78,6 +78,7 @@ window.FATOS_I18N = {
       colMods: 'Mods & Modrinth',
       org: 'FATOs on Modrinth',
       motioncraftGithub: 'MotionCraft on GitHub',
+      discord: 'Support on Discord',
       colStudio: 'Studio',
       colLegal: 'Legal',
       navMods: 'Mods and Modrinth links',
@@ -180,8 +181,9 @@ window.FATOS_I18N = {
       cta: {
         eyebrow: 'Follow the journey',
         title: 'See what we\'re building next.',
-        text: 'Every AetherTune and MotionCraft release lands on Modrinth first. Follow FATOs there and be part of what comes next.',
+        text: 'Every AetherTune and MotionCraft release lands on Modrinth first. For help, bug reports or feedback, join us on Discord.',
         modrinth: 'FATOs on Modrinth',
+        discord: 'Join our Discord',
         story: 'Read our story'
       }
     },
@@ -283,7 +285,10 @@ window.FATOS_I18N = {
       viewRepo: 'View repository',
       openSourceEyebrow: 'Open source',
       openSourceBadge: 'MIT · Open source',
-      openSourceCodeLabel: 'Example clip'
+      openSourceCodeLabel: 'Example clip',
+      supportKicker: 'Support',
+      supportDesc: 'Need help, found a bug or want to suggest something? Our Discord server is the place to reach the FATOs team.',
+      joinDiscord: 'Join our Discord'
     },
 
     about: {
@@ -424,12 +429,12 @@ window.FATOS_I18N = {
 
     legal: {
       common: {
-        updated: 'Last updated: December 15, 2026',
+        updated: 'Last updated: December 16, 2026',
         toc: 'On this page',
         backAbout: 'Back to About',
         questions: 'Questions?',
-        questionsText: 'If anything here is unclear, reach us through the FATOs organization page on Modrinth.',
-        contact: 'Contact on Modrinth'
+        questionsText: 'If anything here is unclear, reach us on our Discord server.',
+        contact: 'Join our Discord'
       },
       terms: {
         eyebrow: 'Legal',
@@ -446,13 +451,13 @@ window.FATOS_I18N = {
         s5h: '5. Intellectual property',
         s5p: 'The FATOs name, logo and original Site content belong to FATOs or are used with permission. Third-party names and logos — including Minecraft, Mojang, Microsoft, Modrinth, Sodium, Fabric and NeoForge — belong to their respective owners and are used only for identification.',
         s6h: '6. Third-party links',
-        s6p: 'The Site links to external platforms, mainly Modrinth. We do not control those services and are not responsible for their content, policies or availability.',
+        s6p: 'The Site links to external platforms, mainly Modrinth, GitHub and Discord. We do not control those services and are not responsible for their content, policies or availability.',
         s7h: '7. Changes',
         s7p: 'We may update the Site, its content and these Terms at any time. The “Last updated” date shows when the Terms last changed. If you keep using the Site after changes are published, you accept the updated Terms.',
         s8h: '8. Liability',
         s8p: 'To the fullest extent permitted by applicable law, FATOs is not liable for any indirect or consequential loss arising from the use of the Site or of our mods. Nothing in these Terms limits liability that cannot be limited by law.',
         s9h: '9. Contact',
-        s9p: 'Questions about these Terms can be sent to us through the FATOs organization page on Modrinth. If any provision of these Terms is found to be unenforceable, the remaining provisions remain in full force.'
+        s9p: 'Questions about these Terms can be sent to us on our Discord server. If any provision of these Terms is found to be unenforceable, the remaining provisions remain in full force.'
       },
       privacy: {
         eyebrow: 'Legal',
@@ -467,7 +472,7 @@ window.FATOS_I18N = {
         s4h: '4. Hosting and server logs',
         s4p: 'The Site is served by a hosting provider, which may process basic technical information — such as IP address, browser type, requested page and timestamps — in server logs to deliver and secure the Site. We do not use these logs to identify individual visitors.',
         s5h: '5. Third-party links',
-        s5p: 'Clicking a link to Modrinth or any other external service takes you to a platform governed by its own privacy policy. We are not responsible for the practices of those services.',
+        s5p: 'Clicking a link to Modrinth, Discord or any other external service takes you to a platform governed by its own privacy policy. We are not responsible for the practices of those services.',
         s6h: '6. Fonts, icons and images',
         s6p: 'Fonts, icons and images are served directly from this Site. We do not embed third-party tracking widgets or load remote fonts.',
         s7h: '7. Your choices',
@@ -475,14 +480,14 @@ window.FATOS_I18N = {
         s8h: '8. Changes to this policy',
         s8p: 'We may update this policy if the Site changes. The date shown on this page indicates the last revision.',
         s9h: '9. Contact',
-        s9p: 'If you have questions about privacy, you can reach us through the FATOs organization page on Modrinth. Any communication you send through Modrinth is also subject to Modrinth\'s own privacy policy.'
+        s9p: 'If you have questions about privacy, you can reach us on our Discord server. Any messages you send through Discord are also subject to Discord\'s own privacy policy.'
       },
       notice: {
         eyebrow: 'Legal',
         title: 'Legal Notice',
         lead: 'Who publishes this website, how it is hosted and which trademarks are mentioned.',
         s1h: '1. Publisher',
-        s1p: 'This website is published by FATOs, an independent Minecraft mod studio founded on August 18, 2026 by Mat Rivera together with RAMs. Editorial responsibility lies with the FATOs team. You can contact us through the FATOs organization page on Modrinth.',
+        s1p: 'This website is published by FATOs, an independent Minecraft mod studio founded on August 18, 2026 by Mat Rivera together with RAMs. Editorial responsibility lies with the FATOs team. You can contact us on our Discord server.',
         s2h: '2. Purpose of the Site',
         s2p: 'The Site is an informational space that presents the studio, how we work, our projects, our team, our history and the legal terms that apply to it. It has no commercial transactions or user accounts.',
         s3h: '3. Hosting',
@@ -492,11 +497,11 @@ window.FATOS_I18N = {
         s5h: '5. Trademarks and independence',
         s5p: 'FATOs is not affiliated with, endorsed by or sponsored by Mojang Synergies AB or Microsoft Corporation. “Minecraft” is a trademark of Mojang Synergies AB. Modrinth, Sodium, Fabric, NeoForge and any other product or project mentioned on the Site are trademarks or works of their respective owners.',
         s6h: '6. External links',
-        s6p: 'The Site includes links to external platforms such as Modrinth. These links are provided for convenience; FATOs does not control or endorse the content of third-party sites and is not responsible for them.',
+        s6p: 'The Site includes links to external platforms such as Modrinth, GitHub and Discord. These links are provided for convenience; FATOs does not control or endorse the content of third-party sites and is not responsible for them.',
         s7h: '7. Availability and changes',
         s7p: 'We work to keep the Site available, accessible and up to date, but we do not guarantee uninterrupted access. We may modify, update or remove any content at any time.',
         s8h: '8. Contact',
-        s8p: 'For any question related to this Legal Notice, you can reach us through the FATOs organization page on Modrinth.'
+        s8p: 'For any question related to this Legal Notice, you can reach us on our Discord server.'
       },
       licenses: {
         eyebrow: 'Legal',
@@ -519,7 +524,7 @@ window.FATOS_I18N = {
         s6h: '6. Trademarks',
         s6p: 'Minecraft is a trademark of Mojang Synergies AB. FATOs is not affiliated with Mojang or Microsoft. All other trademarks mentioned on this Site belong to their respective owners and are used for identification purposes only.',
         s7h: '7. Contact',
-        s7p: 'If you believe any material on this Site has been credited incorrectly, please let us know through the FATOs organization page on Modrinth so we can fix it.'
+        s7p: 'If you believe any material on this Site has been credited incorrectly, please let us know on our Discord server so we can fix it.'
       }
     }
   },
@@ -603,6 +608,7 @@ window.FATOS_I18N = {
       colMods: 'Mods y Modrinth',
       org: 'FATOs en Modrinth',
       motioncraftGithub: 'MotionCraft en GitHub',
+      discord: 'Soporte en Discord',
       colStudio: 'Estudio',
       colLegal: 'Legal',
       navMods: 'Enlaces de mods y Modrinth',
@@ -705,8 +711,9 @@ window.FATOS_I18N = {
       cta: {
         eyebrow: 'Sigue el camino',
         title: 'Descubre lo que estamos construyendo.',
-        text: 'Cada versión de AetherTune y MotionCraft llega primero a Modrinth. Sigue a FATOs allí y forma parte de lo que viene.',
+        text: 'Cada versión de AetherTune y MotionCraft llega primero a Modrinth. Para dudas, errores o sugerencias, únete a nuestro Discord.',
         modrinth: 'FATOs en Modrinth',
+        discord: 'Únete a nuestro Discord',
         story: 'Lee nuestra historia'
       }
     },
@@ -808,7 +815,10 @@ window.FATOS_I18N = {
       viewRepo: 'Ver repositorio',
       openSourceEyebrow: 'Código abierto',
       openSourceBadge: 'MIT · Código abierto',
-      openSourceCodeLabel: 'Clip de ejemplo'
+      openSourceCodeLabel: 'Clip de ejemplo',
+      supportKicker: 'Soporte',
+      supportDesc: '¿Necesitas ayuda, has encontrado un error o quieres proponer algo? Nuestro servidor de Discord es el sitio para contactar con el equipo de FATOs.',
+      joinDiscord: 'Únete a nuestro Discord'
     },
 
     about: {
@@ -949,12 +959,12 @@ window.FATOS_I18N = {
 
     legal: {
       common: {
-        updated: 'Última actualización: 15 de diciembre de 2026',
+        updated: 'Última actualización: 16 de diciembre de 2026',
         toc: 'En esta página',
         backAbout: 'Volver a Sobre nosotros',
         questions: '¿Tienes dudas?',
-        questionsText: 'Si algo de aquí no está claro, escríbenos a través de la página de organización de FATOs en Modrinth.',
-        contact: 'Contactar en Modrinth'
+        questionsText: 'Si algo de aquí no está claro, escríbenos en nuestro servidor de Discord.',
+        contact: 'Únete a nuestro Discord'
       },
       terms: {
         eyebrow: 'Legal',
@@ -971,13 +981,13 @@ window.FATOS_I18N = {
         s5h: '5. Propiedad intelectual',
         s5p: 'El nombre, el logotipo y el contenido original del Sitio pertenecen a FATOs o se utilizan con permiso. Los nombres y logotipos de terceros —incluidos Minecraft, Mojang, Microsoft, Modrinth, Sodium, Fabric y NeoForge— pertenecen a sus respectivos propietarios y se usan únicamente con fines de identificación.',
         s6h: '6. Enlaces a terceros',
-        s6p: 'El Sitio enlaza a plataformas externas, principalmente Modrinth. No controlamos esos servicios y no somos responsables de su contenido, políticas o disponibilidad.',
+        s6p: 'El Sitio enlaza a plataformas externas, principalmente Modrinth, GitHub y Discord. No controlamos esos servicios y no somos responsables de su contenido, políticas o disponibilidad.',
         s7h: '7. Cambios',
         s7p: 'Podemos actualizar el Sitio, su contenido y estos Términos en cualquier momento. La fecha de «Última actualización» indica cuándo cambiaron los Términos por última vez. Si sigues utilizando el Sitio después de publicar cambios, aceptas los Términos actualizados.',
         s8h: '8. Responsabilidad',
         s8p: 'En la medida máxima permitida por la legislación aplicable, FATOs no responde de pérdidas indirectas o derivadas del uso del Sitio o de nuestros mods. Nada en estos Términos limita responsabilidades que no puedan limitarse por ley.',
         s9h: '9. Contacto',
-        s9p: 'Puedes enviarnos cualquier pregunta sobre estos Términos a través de la página de organización de FATOs en Modrinth. Si alguna disposición de estos Términos resultara inaplicable, el resto seguirá vigente.'
+        s9p: 'Puedes enviarnos cualquier pregunta sobre estos Términos en nuestro servidor de Discord. Si alguna disposición de estos Términos resultara inaplicable, el resto seguirá vigente.'
       },
       privacy: {
         eyebrow: 'Legal',
@@ -992,7 +1002,7 @@ window.FATOS_I18N = {
         s4h: '4. Alojamiento y registros del servidor',
         s4p: 'El Sitio se sirve desde un proveedor de alojamiento, que puede tratar información técnica básica —como la dirección IP, el tipo de navegador, la página solicitada y la fecha y hora— en registros del servidor para prestar el servicio y garantizar su seguridad. No utilizamos esos registros para identificar a visitantes concretos.',
         s5h: '5. Enlaces a terceros',
-        s5p: 'Al pulsar un enlace a Modrinth o a cualquier otro servicio externo accedes a una plataforma regida por su propia política de privacidad. No somos responsables de las prácticas de esos servicios.',
+        s5p: 'Al pulsar un enlace a Modrinth, Discord o a cualquier otro servicio externo accedes a una plataforma regida por su propia política de privacidad. No somos responsables de las prácticas de esos servicios.',
         s6h: '6. Fuentes, iconos e imágenes',
         s6p: 'Las fuentes, los iconos y las imágenes se sirven directamente desde este Sitio. No incrustamos widgets de rastreo de terceros ni cargamos fuentes remotas.',
         s7h: '7. Tus opciones',
@@ -1000,14 +1010,14 @@ window.FATOS_I18N = {
         s8h: '8. Cambios en esta política',
         s8p: 'Podemos actualizar esta política si el Sitio cambia. La fecha que aparece en esta página indica la última revisión.',
         s9h: '9. Contacto',
-        s9p: 'Si tienes dudas sobre privacidad, puedes escribirnos a través de la página de organización de FATOs en Modrinth. Cualquier comunicación que envíes mediante Modrinth se rige también por la política de privacidad de Modrinth.'
+        s9p: 'Si tienes dudas sobre privacidad, puedes escribirnos en nuestro servidor de Discord. Cualquier mensaje que envíes a través de Discord se rige también por la política de privacidad de Discord.'
       },
       notice: {
         eyebrow: 'Legal',
         title: 'Aviso legal',
         lead: 'Quién publica esta web, cómo se aloja y qué marcas se mencionan.',
         s1h: '1. Titular',
-        s1p: 'Esta web la publica FATOs, un estudio independiente de mods de Minecraft fundado el 18 de agosto de 2026 por Mat Rivera junto a RAMs. La responsabilidad editorial corresponde al equipo de FATOs. Puedes contactarnos a través de la página de organización de FATOs en Modrinth.',
+        s1p: 'Esta web la publica FATOs, un estudio independiente de mods de Minecraft fundado el 18 de agosto de 2026 por Mat Rivera junto a RAMs. La responsabilidad editorial corresponde al equipo de FATOs. Puedes contactarnos en nuestro servidor de Discord.',
         s2h: '2. Finalidad del Sitio',
         s2p: 'El Sitio es un espacio informativo que presenta el estudio, cómo trabajamos, nuestros proyectos, nuestro equipo, nuestra historia y los términos legales que lo rigen. No incluye transacciones comerciales ni cuentas de usuario.',
         s3h: '3. Alojamiento',
@@ -1017,11 +1027,11 @@ window.FATOS_I18N = {
         s5h: '5. Marcas y ausencia de afiliación',
         s5p: 'FATOs no está afiliado, respaldado ni patrocinado por Mojang Synergies AB ni por Microsoft Corporation. «Minecraft» es una marca registrada de Mojang Synergies AB. Modrinth, Sodium, Fabric, NeoForge y cualquier otro producto o proyecto mencionado en el Sitio son marcas o creaciones de sus respectivos propietarios.',
         s6h: '6. Enlaces externos',
-        s6p: 'El Sitio incluye enlaces a plataformas externas como Modrinth. Se ofrecen por comodidad; FATOs no controla ni respalda el contenido de sitios de terceros y no se responsabiliza de ellos.',
+        s6p: 'El Sitio incluye enlaces a plataformas externas como Modrinth, GitHub y Discord. Se ofrecen por comodidad; FATOs no controla ni respalda el contenido de sitios de terceros y no se responsabiliza de ellos.',
         s7h: '7. Disponibilidad y cambios',
         s7p: 'Trabajamos para mantener el Sitio disponible, accesible y actualizado, pero no garantizamos un acceso ininterrumpido. Podemos modificar, actualizar o retirar cualquier contenido en cualquier momento.',
         s8h: '8. Contacto',
-        s8p: 'Para cualquier cuestión relacionada con este Aviso legal, puedes escribirnos a través de la página de organización de FATOs en Modrinth.'
+        s8p: 'Para cualquier cuestión relacionada con este Aviso legal, puedes escribirnos en nuestro servidor de Discord.'
       },
       licenses: {
         eyebrow: 'Legal',
@@ -1044,7 +1054,7 @@ window.FATOS_I18N = {
         s6h: '6. Marcas registradas',
         s6p: 'Minecraft es una marca registrada de Mojang Synergies AB. FATOs no está afiliado a Mojang ni a Microsoft. El resto de marcas mencionadas en este Sitio pertenecen a sus respectivos propietarios y se utilizan únicamente con fines de identificación.',
         s7h: '7. Contacto',
-        s7p: 'Si crees que algún material de este Sitio no está acreditado correctamente, indícanoslo a través de la página de organización de FATOs en Modrinth para que podamos corregirlo.'
+        s7p: 'Si crees que algún material de este Sitio no está acreditado correctamente, indícanoslo en nuestro servidor de Discord para que podamos corregirlo.'
       }
     }
   }
