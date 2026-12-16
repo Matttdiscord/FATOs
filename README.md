@@ -117,7 +117,7 @@ involved, and Discord does not run the page's JavaScript for previews.
   `og:url`) on each page remain as static English metadata.
 - Discord caches link previews for about 30 minutes. To test changes right away,
   share the URL with a new query string such as `?v=2`.
-- On live GitHub Pages, previews only work when the image URLs in the payload
+- On the live site, previews only work when the image URLs in the payload
   return 200 without redirects and the page is served as `text/html`.
 
 ### Direct downloads
@@ -152,9 +152,13 @@ Privacy Policy and Terms as well.
 
 ## Deployment
 
-Everything is relative, so the folder works from a domain root, a subfolder or
-GitHub Pages. For GitHub Pages, push the contents of this folder to the
-repository and serve the `main` branch from the root.
+Everything is relative, so the folder works from a domain root, a subfolder,
+Netlify or GitHub Pages. The public site is deployed at
+`https://fatosweb.netlify.app/`. The absolute URLs used in link previews
+(`og:url`, `og:image`, the Discord component embed payload and its buttons)
+point to that domain; if the site moves, update them in all HTML files. For
+GitHub Pages, push the contents of this folder to the repository and serve the
+`main` branch from the root.
 
 ## Credits
 
