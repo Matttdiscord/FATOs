@@ -99,6 +99,27 @@ Support is handled through the FATOs Discord server:
 pages and the contact block of the legal pages. If the invite changes, update
 `links.discord` and search the HTML files and `i18n.js` for the old URL.
 
+### Discord link embed
+
+Every page includes a `<script id="discord:component-embed" type="application/json">`
+in its `<head>`. When someone shares a FATOs link in Discord, the link preview
+is drawn from that payload (banner, logo, studio information and Web, Modrinth
+and Discord buttons) using Discord Component Embeds. No bot or webhook is
+involved, and Discord does not run the page's JavaScript for previews.
+
+- Discord limits the payload to 3,000 bytes and 40 components, so keep the JSON
+  compact.
+- Media URLs in the payload must be absolute; the banner is
+  `assets/img/brand/og-image.png` and the logo is
+  `assets/img/brand/favicon-512.png`.
+- The payload is the same on every page. If you change it, update all HTML
+  files; the fallback Open Graph tags (`og:title`, `og:description`, `og:image`,
+  `og:url`) on each page remain as static English metadata.
+- Discord caches link previews for about 30 minutes. To test changes right away,
+  share the URL with a new query string such as `?v=2`.
+- On live GitHub Pages, previews only work when the image URLs in the payload
+  return 200 without redirects and the page is served as `text/html`.
+
 ### Direct downloads
 
 Both mods have an empty `downloadsList: []`. Add entries like this when direct
