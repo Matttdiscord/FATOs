@@ -12,7 +12,6 @@ switcher.
 - `index.html` — home
 - `projects.html` — project list and comparison table
 - `mods/aethertune.html` — AetherTune page
-- `mods/motioncraft.html` — MotionCraft page
 - `about.html`, `team.html`, `history.html` — studio pages
 - `legal/terms.html`, `legal/privacy.html`, `legal/notice.html`, `legal/licenses.html` — legal pages
 
@@ -35,7 +34,6 @@ team.html
 history.html
 mods/
   aethertune.html
-  motioncraft.html
 legal/
   terms.html
   privacy.html
@@ -76,20 +74,6 @@ AetherTune figures were taken from the Modrinth API on 2026-12-15 (1,726
 downloads, 5 followers, 21 version files). When they change, update
 `downloads`, `followers`, `publishedVersions`, `firstPublished`, `updated`,
 `latestVersion` and `syncedAt` in `data.js`.
-
-MotionCraft's Modrinth page was not public on that date, so its entry has
-`status: 'unavailable'`, `statusNote` set and null statistics. To publish it:
-
-1. Check the final Modrinth URL and update `mods.motioncraft.modrinth`,
-   `links.motioncraft` and the link in `legal/licenses.html` if the slug changed.
-2. Set `status: 'available'` and `statusNote: null`.
-3. Fill in `downloads`, `followers`, `publishedVersions`, `latestVersion`,
-   `updated` and `firstPublished`.
-4. Update `syncedAt`.
-
-MotionCraft's source is at `https://github.com/Matttdiscord/motioncraft`. The
-page's open-source section is built from `mods.motioncraft.github`,
-`mods.motioncraft.openSource` and `mods.motioncraft.openSourceCode`.
 
 ### Support
 
@@ -162,7 +146,7 @@ GitHub Pages, push the contents of this folder to the repository and serve the
 
 ## Credits
 
-- AetherTune and MotionCraft are released under the MIT licence.
+- AetherTune is released under the MIT licence.
 - Bricolage Grotesque and Instrument Sans are licensed under the SIL Open Font
   License 1.1; the licence texts are in `assets/fonts/`.
 - Interface icons are inline SVG in `assets/js/main.js`.

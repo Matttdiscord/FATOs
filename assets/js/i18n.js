@@ -3,19 +3,15 @@ window.FATOS_I18N = {
     meta: {
       home: {
         title: 'FATOs — Independent Minecraft Mod Studio',
-        desc: 'FATOs is an independent Minecraft studio crafting performance mods, player animations and the tooling behind them. Discover AetherTune and MotionCraft.'
+        desc: 'FATOs is an independent Minecraft studio crafting performance mods and the tooling behind them. Discover AetherTune.'
       },
       projects: {
         title: 'Projects — FATOs',
-        desc: 'Explore the FATOs projects: AetherTune, the automatic optimizer for Sodium, and MotionCraft, contextual player animations for Minecraft Java.'
+        desc: 'Explore the FATOs projects: AetherTune, the automatic optimizer for Sodium for Minecraft Java.'
       },
       modAethertune: {
         title: 'AetherTune — FATOs',
         desc: 'AetherTune is an automatic optimizer for Sodium that tunes Minecraft to your hardware. Features, compatibility, version history and downloads.'
-      },
-      modMotioncraft: {
-        title: 'MotionCraft — FATOs',
-        desc: 'MotionCraft adds contextual player animations to Minecraft Java (Fabric): movement, combat, tools, emotes and environmental reactions.'
       },
       about: {
         title: 'About — FATOs',
@@ -27,7 +23,7 @@ window.FATOS_I18N = {
       },
       history: {
         title: 'History — FATOs',
-        desc: 'The story of FATOs: from an idea in June 2026 to a Minecraft studio with two mods and its own AI.'
+        desc: 'The story of FATOs: from an idea in June 2026 to a Minecraft studio with a mod and its own AI.'
       },
       legalTerms: {
         title: 'Terms & Conditions — FATOs',
@@ -74,10 +70,9 @@ window.FATOS_I18N = {
 
     footer: {
       tagline: 'Tuned to run lighter. Crafted to feel alive.',
-      desc: 'An independent Minecraft mod studio building performance tools, player animations and the intelligence behind them.',
+      desc: 'An independent Minecraft mod studio building performance tools and the intelligence behind them.',
       colMods: 'Mods & Modrinth',
       org: 'FATOs on Modrinth',
-      motioncraftGithub: 'MotionCraft on GitHub',
       discord: 'Support on Discord',
       colStudio: 'Studio',
       colLegal: 'Legal',
@@ -96,22 +91,20 @@ window.FATOS_I18N = {
       hero: {
         badge: 'Independent Minecraft mod studio',
         titleHtml: 'Tuned to run <span class="hl hl--purple">lighter.</span><br>Crafted to feel <span class="hl hl--lime">alive.</span>',
-        lead: 'FATOs is an independent Minecraft studio crafting performance mods, player animations and the tooling behind them — built with care, tested with rigor and shaped by the community that plays with them.',
+        lead: 'FATOs is an independent Minecraft studio crafting performance mods and the tooling behind them — built with care, tested with rigor and shaped by the community that plays with them.',
         ctaMods: 'Explore our mods',
         ctaAbout: 'Meet the studio',
         point1: 'Fabric & NeoForge',
         point2: 'Minecraft 1.20 – 26.4',
         point3: 'MIT-licensed mods',
-        stageAria: 'A card with the FATOs logo surrounded by our two projects: AetherTune and MotionCraft',
+        stageAria: 'A card with the FATOs logo and our project, AetherTune',
         atTag: 'Sodium optimizer',
         atStatus: 'Available',
-        mcTag: 'Player animations',
-        mcStatus: 'Pending release',
         briosPill: 'Brios · In-house AI'
       },
       marquee: {
         performance: 'Performance',
-        animation: 'Animation',
+        quality: 'Quality',
         ai: 'In-house AI',
         versions: 'Version care',
         fabric: 'Fabric',
@@ -121,17 +114,17 @@ window.FATOS_I18N = {
       what: {
         eyebrow: 'What we do',
         title: 'Fewer things, done properly.',
-        lead: 'We would rather ship two mods we are proud of than ten we cannot stand behind. Everything we make falls into four simple areas.',
+        lead: 'We would rather ship one mod we are proud of than ten we cannot stand behind. Everything we make falls into four simple areas.',
         c1Tag: 'Performance',
         c1Title: 'Mods that make Minecraft run lighter',
         c1Text: 'Optimization that understands your hardware. AetherTune reads your RAM, CPU and GPU and tunes Sodium, Sodium Extra and vanilla settings for you.',
         c1Meta: 'Sodium · RAM profiles · AUTO',
         c1Link: 'Explore AetherTune',
-        c2Tag: 'Animation',
-        c2Title: 'Movement that makes the player feel alive',
-        c2Text: 'Contextual animations that respond to what you do and where you are — from a first step to an emote shared with friends.',
-        c2Meta: 'Emotes · Combat · Custom clips',
-        c2Link: 'Explore MotionCraft',
+        c2Tag: 'Quality',
+        c2Title: 'Tested before it reaches you',
+        c2Text: 'Every release is checked across loaders and Minecraft versions by the team — and by Brios — so it feels solid from day one.',
+        c2Meta: 'Testing · Stability · Bug hunting',
+        c2Link: 'See how we work',
         c3Tag: 'In-house AI',
         c3Title: 'Automation that keeps quality high',
         c3Text: 'Brios, our own AI, helps automate updates, hunt bugs, find improvements and share the testing workload with RAMs.',
@@ -146,7 +139,7 @@ window.FATOS_I18N = {
       projects: {
         eyebrow: 'Projects',
         title: 'In the workshop right now.',
-        lead: 'Two projects, one standard: each one starts with a real question about how Minecraft plays.',
+        lead: 'One mod, one standard: everything starts with a real question about how Minecraft plays.',
         viewAll: 'All project details',
         viewMod: 'View mod',
         modrinth: 'View on Modrinth'
@@ -181,7 +174,7 @@ window.FATOS_I18N = {
       cta: {
         eyebrow: 'Follow the journey',
         title: 'See what we\'re building next.',
-        text: 'Every AetherTune and MotionCraft release lands on Modrinth first. For help, bug reports or feedback, join us on Discord.',
+        text: 'Every AetherTune release lands on Modrinth first. For help, bug reports or feedback, join us on Discord.',
         modrinth: 'FATOs on Modrinth',
         discord: 'Join our Discord',
         story: 'Read our story'
@@ -193,8 +186,8 @@ window.FATOS_I18N = {
       title: 'Mods in the workshop.',
       lead: 'Every FATOs project starts with a small question: can Minecraft feel better here? These are the answers we are working on right now.',
       glanceEyebrow: 'At a glance',
-      glanceTitle: 'The essentials, side by side.',
-      glanceLead: 'A quick comparison of our current projects. Open a mod page for features, compatibility and the full version history.',
+      glanceTitle: 'The essentials, at a glance.',
+      glanceLead: 'A quick look at our current project. Open its mod page for features, compatibility and the full version history.',
       table: {
         project: 'Project',
         status: 'Status',
@@ -281,7 +274,7 @@ window.FATOS_I18N = {
       versionsCount: '{n} supported versions',
       viewGithub: 'Source on GitHub',
       sourceKicker: 'Open source',
-      sourceDesc: 'Source code, issues and the custom animation guide live in the public repository under the MIT license.',
+      sourceDesc: 'Source code, issues and documentation live in the public repository under the MIT license.',
       viewRepo: 'View repository',
       openSourceEyebrow: 'Open source',
       openSourceBadge: 'MIT · Open source',
@@ -378,10 +371,10 @@ window.FATOS_I18N = {
     history: {
       heroEyebrow: 'History',
       heroTitle: 'How FATOs came to be.',
-      heroLead: 'From one idea in June 2026 to two mods and an in-house AI — the story so far.',
+      heroLead: 'From one idea in June 2026 to a mod and an in-house AI — the story so far.',
       originsEyebrow: 'Where it started',
       originsTitle: 'First came MotionEstudios.',
-      originsText: 'FATOs started with Mat\'s idea of creating a studio called MotionEstudios — a name we would later also use for one of our mods. Mat began thinking about the project in mid-June 2026, about two months before its official creation. From there, he looked for someone to join the team and found RAMs, who was interested in joining the proposal. From that moment, everything began.',
+      originsText: 'FATOs started with Mat\'s idea of creating a studio called MotionEstudios. Mat began thinking about the project in mid-June 2026, about two months before its official creation. From there, he looked for someone to join the team and found RAMs, who was interested in joining the proposal. From that moment, everything began.',
       quote: 'From that moment, everything began.',
       quoteCite: 'The FATOs origin story',
       milestonesEyebrow: 'The beginning',
@@ -397,7 +390,7 @@ window.FATOS_I18N = {
       m3Text: 'Mat and RAMs create FATOs as the brand for their mods.',
       timelineEyebrow: 'Timeline',
       timelineTitle: 'The journey so far.',
-      timelineLead: 'From the creation of the studio to our second mod, step by step.',
+      timelineLead: 'From the creation of the studio to today, step by step.',
       t1Date: 'August 18, 2026',
       t1Title: 'FATOs is created',
       t2Date: 'August 20, 2026',
@@ -413,12 +406,6 @@ window.FATOS_I18N = {
       t4Items: [
         'Development begins on a small AI assistant for our projects.',
         'Later, this AI would take charge of updating AetherTune, hunting for bugs and automating different tasks — which gave rise to the idea of adapting the system to more mods.'
-      ],
-      t5Date: 'November 29 – December 10, 2026',
-      t5Title: 'MotionCraft arrives',
-      t5Items: [
-        'After updating AetherTune to adapt it — setting up its variables and lines of code to work with more mods — we decided to start another project.',
-        'Finally, on December 10, we published our second mod, called MotionCraft.'
       ],
       t6Date: 'Coming soon…',
       t6Title: 'The next chapter',
@@ -447,7 +434,7 @@ window.FATOS_I18N = {
         s3h: '3. Use of the Site',
         s3p: 'You may access and browse the Site for personal, lawful purposes. You agree not to misuse the Site, attempt to disrupt its normal operation, scrape it in a way that harms its availability, or use its content in a way that infringes the rights of FATOs or third parties.',
         s4h: '4. Our mods',
-        s4p: 'Each mod is governed by the license stated on its page and on its official Modrinth listing. AetherTune and MotionCraft are currently released under the MIT License. Mods are provided “as is” and “as available”, without warranties of any kind. Features, compatibility and availability may change at any time.',
+        s4p: 'Each mod is governed by the license stated on its page and on its official Modrinth listing. AetherTune is currently released under the MIT License. Mods are provided “as is” and “as available”, without warranties of any kind. Features, compatibility and availability may change at any time.',
         s5h: '5. Intellectual property',
         s5p: 'The FATOs name, logo and original Site content belong to FATOs or are used with permission. Third-party names and logos — including Minecraft, Mojang, Microsoft, Modrinth, Sodium, Fabric and NeoForge — belong to their respective owners and are used only for identification.',
         s6h: '6. Third-party links',
@@ -508,19 +495,19 @@ window.FATOS_I18N = {
         title: 'Licenses & Attributions',
         lead: 'We believe in giving credit where it is due. These are the licenses behind our mods and the materials used on this Site.',
         s1h: '1. Our mods',
-        s1p: 'Both of our current mods are released under the MIT License. This license allows anyone to use, copy, modify and distribute the software, provided that the copyright notice and permission notice are included in all copies or substantial portions of the software. MotionCraft\'s source code is publicly available on GitHub, where anyone can contribute new animations and improvements.',
+        s1p: 'AetherTune is released under the MIT License. This license allows anyone to use, copy, modify and distribute the software, provided that the copyright notice and permission notice are included in all copies or substantial portions of the software.',
         tableProject: 'Project',
         tableLicense: 'License',
         tableListing: 'Official links',
         s1p2: 'Icons and screenshots shown on this Site come from each project\'s official materials. The complete license text is available in each project\'s repository and listing.',
         s2h: '2. Dependencies and compatible software',
-        s2p: 'Our mods are designed for third-party software and are not affiliated with its authors. AetherTune requires Sodium and Fabric API, supports NeoForge, and can detect compatible mods such as Sodium Extra, ImmediatelyFast, EntityCulling, More Culling, Dynamic FPS, ModernFix and Lithium. MotionCraft requires Fabric Loader, Fabric API and Java 25. The names and logos of these projects belong to their respective authors, and their use is governed by their own licenses.',
+        s2p: 'Our mods are designed for third-party software and are not affiliated with its authors. AetherTune requires Sodium and Fabric API, supports NeoForge, and can detect compatible mods such as Sodium Extra, ImmediatelyFast, EntityCulling, More Culling, Dynamic FPS, ModernFix and Lithium. The names and logos of these projects belong to their respective authors, and their use is governed by their own licenses.',
         s3h: '3. Fonts',
         s3p: 'This Site uses the Bricolage Grotesque and Instrument Sans typefaces, both distributed under the SIL Open Font License 1.1. They are self-hosted, and the license texts are included with the Site\'s font files.',
         s4h: '4. Icons',
         s4p: 'The interface icons on this Site are original inline SVG drawings created for FATOs. No third-party icon library is used or required.',
         s5h: '5. Images and brand assets',
-        s5p: 'The FATOs logo, the team images and the mod icons were provided by FATOs or belong to their respective projects. AetherTune screenshots are taken from the mod\'s official Modrinth gallery. The MotionCraft title sequence image is part of the project\'s official promotional material.',
+        s5p: 'The FATOs logo, the team images and the mod icons were provided by FATOs or belong to their respective projects. AetherTune screenshots are taken from the mod\'s official Modrinth gallery.',
         s6h: '6. Trademarks',
         s6p: 'Minecraft is a trademark of Mojang Synergies AB. FATOs is not affiliated with Mojang or Microsoft. All other trademarks mentioned on this Site belong to their respective owners and are used for identification purposes only.',
         s7h: '7. Contact',
@@ -533,19 +520,15 @@ window.FATOS_I18N = {
     meta: {
       home: {
         title: 'FATOs — Estudio independiente de mods de Minecraft',
-        desc: 'FATOs es un estudio independiente de Minecraft que crea mods de rendimiento, animaciones de jugador y las herramientas que hay detrás. Descubre AetherTune y MotionCraft.'
+        desc: 'FATOs es un estudio independiente de Minecraft que crea mods de rendimiento y las herramientas que hay detrás. Descubre AetherTune.'
       },
       projects: {
         title: 'Proyectos — FATOs',
-        desc: 'Explora los proyectos de FATOs: AetherTune, el optimizador automático para Sodium, y MotionCraft, animaciones contextuales para Minecraft Java.'
+        desc: 'Explora los proyectos de FATOs: AetherTune, el optimizador automático para Sodium para Minecraft Java.'
       },
       modAethertune: {
         title: 'AetherTune — FATOs',
         desc: 'AetherTune es un optimizador automático para Sodium que ajusta Minecraft a tu hardware. Características, compatibilidad, historial de versiones y descargas.'
-      },
-      modMotioncraft: {
-        title: 'MotionCraft — FATOs',
-        desc: 'MotionCraft añade animaciones contextuales al jugador de Minecraft Java (Fabric): movimiento, combate, herramientas, emotes y reacciones al entorno.'
       },
       about: {
         title: 'Sobre nosotros — FATOs',
@@ -557,7 +540,7 @@ window.FATOS_I18N = {
       },
       history: {
         title: 'Historia — FATOs',
-        desc: 'La historia de FATOs: de una idea en junio de 2026 a un estudio de Minecraft con dos mods y su propia IA.'
+        desc: 'La historia de FATOs: de una idea en junio de 2026 a un estudio de Minecraft con un mod y su propia IA.'
       },
       legalTerms: {
         title: 'Términos y condiciones — FATOs',
@@ -604,10 +587,9 @@ window.FATOS_I18N = {
 
     footer: {
       tagline: 'Afinados para correr más ligeros. Creados para sentirse vivos.',
-      desc: 'Un estudio independiente de mods de Minecraft que crea herramientas de rendimiento, animaciones de jugador y la inteligencia que hay detrás.',
+      desc: 'Un estudio independiente de mods de Minecraft que crea herramientas de rendimiento y la inteligencia que hay detrás.',
       colMods: 'Mods y Modrinth',
       org: 'FATOs en Modrinth',
-      motioncraftGithub: 'MotionCraft en GitHub',
       discord: 'Soporte en Discord',
       colStudio: 'Estudio',
       colLegal: 'Legal',
@@ -626,22 +608,20 @@ window.FATOS_I18N = {
       hero: {
         badge: 'Estudio independiente de mods de Minecraft',
         titleHtml: 'Afinados para ir <span class="hl hl--purple">más ligeros.</span><br>Creados para <span class="hl hl--lime">sentirse vivos.</span>',
-        lead: 'FATOs es un estudio independiente de Minecraft que crea mods de rendimiento, animaciones de jugador y las herramientas que hay detrás: hechos con cuidado, probados con rigor y moldeados por la comunidad que juega con ellos.',
+        lead: 'FATOs es un estudio independiente de Minecraft que crea mods de rendimiento y las herramientas que hay detrás: hechos con cuidado, probados con rigor y moldeados por la comunidad que juega con ellos.',
         ctaMods: 'Descubre nuestros mods',
         ctaAbout: 'Conoce el estudio',
         point1: 'Fabric y NeoForge',
         point2: 'Minecraft 1.20 – 26.4',
         point3: 'Mods con licencia MIT',
-        stageAria: 'Una tarjeta con el logotipo de FATOs rodeada por nuestros dos proyectos: AetherTune y MotionCraft',
+        stageAria: 'Una tarjeta con el logotipo de FATOs y nuestro proyecto, AetherTune',
         atTag: 'Optimizador de Sodium',
         atStatus: 'Disponible',
-        mcTag: 'Animaciones de jugador',
-        mcStatus: 'Próximamente',
         briosPill: 'Brios · IA propia'
       },
       marquee: {
         performance: 'Rendimiento',
-        animation: 'Animación',
+        quality: 'Calidad',
         ai: 'IA propia',
         versions: 'Soporte de versiones',
         fabric: 'Fabric',
@@ -651,17 +631,17 @@ window.FATOS_I18N = {
       what: {
         eyebrow: 'Qué hacemos',
         title: 'Pocas cosas, pero bien hechas.',
-        lead: 'Preferimos lanzar dos mods de los que estar orgullosos que diez que no podamos defender. Todo lo que hacemos encaja en cuatro áreas sencillas.',
+        lead: 'Preferimos lanzar un mod del que estar orgullosos que diez que no podamos defender. Todo lo que hacemos encaja en cuatro áreas sencillas.',
         c1Tag: 'Rendimiento',
         c1Title: 'Mods que hacen que Minecraft corra más ligero',
         c1Text: 'Optimización que entiende tu hardware. AetherTune lee tu RAM, tu CPU y tu GPU y ajusta Sodium, Sodium Extra y los ajustes del juego por ti.',
         c1Meta: 'Sodium · Perfiles de RAM · AUTO',
         c1Link: 'Descubre AetherTune',
-        c2Tag: 'Animación',
-        c2Title: 'Movimiento que hace que el jugador se sienta vivo',
-        c2Text: 'Animaciones contextuales que responden a lo que haces y a dónde estás, desde un primer paso hasta un emote compartido con amigos.',
-        c2Meta: 'Emotes · Combate · Clips propios',
-        c2Link: 'Descubre MotionCraft',
+        c2Tag: 'Calidad',
+        c2Title: 'Probado antes de llegar a ti',
+        c2Text: 'Cada versión se revisa en distintos cargadores y versiones de Minecraft por el equipo —y por Brios— para que funcione bien desde el primer día.',
+        c2Meta: 'Pruebas · Estabilidad · Errores',
+        c2Link: 'Así trabajamos',
         c3Tag: 'IA propia',
         c3Title: 'Automatización que mantiene la calidad alta',
         c3Text: 'Brios, nuestra propia IA, ayuda a automatizar actualizaciones, cazar errores, encontrar mejoras y repartir el trabajo de pruebas con RAMs.',
@@ -676,7 +656,7 @@ window.FATOS_I18N = {
       projects: {
         eyebrow: 'Proyectos',
         title: 'Ahora mismo en el taller.',
-        lead: 'Dos proyectos, un mismo estándar: cada uno parte de una pregunta real sobre cómo se juega a Minecraft.',
+        lead: 'Un mod, un mismo estándar: todo parte de una pregunta real sobre cómo se juega a Minecraft.',
         viewAll: 'Ver todos los proyectos',
         viewMod: 'Ver mod',
         modrinth: 'Ver en Modrinth'
@@ -711,7 +691,7 @@ window.FATOS_I18N = {
       cta: {
         eyebrow: 'Sigue el camino',
         title: 'Descubre lo que estamos construyendo.',
-        text: 'Cada versión de AetherTune y MotionCraft llega primero a Modrinth. Para dudas, errores o sugerencias, únete a nuestro Discord.',
+        text: 'Cada versión de AetherTune llega primero a Modrinth. Para dudas, errores o sugerencias, únete a nuestro Discord.',
         modrinth: 'FATOs en Modrinth',
         discord: 'Únete a nuestro Discord',
         story: 'Lee nuestra historia'
@@ -723,8 +703,8 @@ window.FATOS_I18N = {
       title: 'Mods en el taller.',
       lead: 'Cada proyecto de FATOs empieza con una pregunta sencilla: ¿puede Minecraft sentirse mejor aquí? Estas son las respuestas en las que trabajamos ahora mismo.',
       glanceEyebrow: 'De un vistazo',
-      glanceTitle: 'Lo esencial, lado a lado.',
-      glanceLead: 'Una comparación rápida de nuestros proyectos actuales. Abre la página de cada mod para ver sus características, compatibilidad y todo su historial de versiones.',
+      glanceTitle: 'Lo esencial, de un vistazo.',
+      glanceLead: 'Un vistazo rápido a nuestro proyecto actual. Abre su página para ver características, compatibilidad y todo su historial de versiones.',
       table: {
         project: 'Proyecto',
         status: 'Estado',
@@ -811,7 +791,7 @@ window.FATOS_I18N = {
       versionsCount: '{n} versiones compatibles',
       viewGithub: 'Código en GitHub',
       sourceKicker: 'Código abierto',
-      sourceDesc: 'El código fuente, los issues y la guía de animaciones personalizadas están en el repositorio público bajo licencia MIT.',
+      sourceDesc: 'El código fuente, los issues y la documentación están en el repositorio público bajo licencia MIT.',
       viewRepo: 'Ver repositorio',
       openSourceEyebrow: 'Código abierto',
       openSourceBadge: 'MIT · Código abierto',
@@ -908,10 +888,10 @@ window.FATOS_I18N = {
     history: {
       heroEyebrow: 'Historia',
       heroTitle: 'Así nació FATOs.',
-      heroLead: 'De una idea en junio de 2026 a dos mods y una IA propia: la historia hasta hoy.',
+      heroLead: 'De una idea en junio de 2026 a un mod y una IA propia: la historia hasta hoy.',
       originsEyebrow: 'Dónde empezó',
       originsTitle: 'Todo empezó con MotionEstudios.',
-      originsText: 'FATOs comenzó con la idea de Mat de crear un estudio llamado MotionEstudios, nombre que posteriormente también utilizaríamos para uno de nuestros mods. Mat empezó a pensar en el proyecto a mediados de junio de 2026, aproximadamente dos meses antes de su creación oficial. A partir de ahí buscó a alguien para formar parte del equipo y encontró a RAMs, quien estaba interesado en unirse a la propuesta. Desde ese momento, comenzó todo.',
+      originsText: 'FATOs comenzó con la idea de Mat de crear un estudio llamado MotionEstudios. Mat empezó a pensar en el proyecto a mediados de junio de 2026, aproximadamente dos meses antes de su creación oficial. A partir de ahí buscó a alguien para formar parte del equipo y encontró a RAMs, quien estaba interesado en unirse a la propuesta. Desde ese momento, comenzó todo.',
       quote: 'Desde ese momento, comenzó todo.',
       quoteCite: 'El origen de FATOs',
       milestonesEyebrow: 'El comienzo',
@@ -927,7 +907,7 @@ window.FATOS_I18N = {
       m3Text: 'Mat y RAMs crean FATOs como marca para sus mods.',
       timelineEyebrow: 'Línea temporal',
       timelineTitle: 'La trayectoria hasta hoy.',
-      timelineLead: 'Desde la creación del estudio hasta nuestro segundo mod, paso a paso.',
+      timelineLead: 'Desde la creación del estudio hasta hoy, paso a paso.',
       t1Date: '18 de agosto de 2026',
       t1Title: 'Se crea FATOs',
       t2Date: '20 de agosto de 2026',
@@ -943,12 +923,6 @@ window.FATOS_I18N = {
       t4Items: [
         'Comienza el desarrollo de una pequeña IA ayudante para nuestros proyectos.',
         'Más adelante, esta IA se encargaría de actualizar, buscar errores y automatizar diferentes tareas de AetherTune, dando lugar a la idea de adaptar este sistema a más mods.'
-      ],
-      t5Date: '29 de noviembre – 10 de diciembre de 2026',
-      t5Title: 'Llega MotionCraft',
-      t5Items: [
-        'Después de actualizar AetherTune para adaptarlo y configurar sus variables y líneas de código para trabajar con más mods, decidimos comenzar otro proyecto.',
-        'Finalmente, el 10 de diciembre publicamos nuestro segundo mod, llamado MotionCraft.'
       ],
       t6Date: 'Próximamente…',
       t6Title: 'El siguiente capítulo',
@@ -977,7 +951,7 @@ window.FATOS_I18N = {
         s3h: '3. Uso del Sitio',
         s3p: 'Puedes acceder y navegar por el Sitio con fines personales y lícitos. Te comprometes a no hacer un uso indebido del Sitio, a no intentar interrumpir su funcionamiento normal, a no extraer su contenido de forma que perjudique su disponibilidad y a no utilizarlo vulnerando los derechos de FATOs o de terceros.',
         s4h: '4. Nuestros mods',
-        s4p: 'Cada mod se rige por la licencia indicada en su página y en su ficha oficial de Modrinth. AetherTune y MotionCraft se publican actualmente bajo la licencia MIT. Los mods se ofrecen «tal cual» y «según disponibilidad», sin garantías de ningún tipo. Sus funciones, compatibilidad y disponibilidad pueden cambiar en cualquier momento.',
+        s4p: 'Cada mod se rige por la licencia indicada en su página y en su ficha oficial de Modrinth. AetherTune se publica actualmente bajo la licencia MIT. Los mods se ofrecen «tal cual» y «según disponibilidad», sin garantías de ningún tipo. Sus funciones, compatibilidad y disponibilidad pueden cambiar en cualquier momento.',
         s5h: '5. Propiedad intelectual',
         s5p: 'El nombre, el logotipo y el contenido original del Sitio pertenecen a FATOs o se utilizan con permiso. Los nombres y logotipos de terceros —incluidos Minecraft, Mojang, Microsoft, Modrinth, Sodium, Fabric y NeoForge— pertenecen a sus respectivos propietarios y se usan únicamente con fines de identificación.',
         s6h: '6. Enlaces a terceros',
@@ -1038,19 +1012,19 @@ window.FATOS_I18N = {
         title: 'Licencias y atribuciones',
         lead: 'Creemos en dar crédito a quien corresponde. Estas son las licencias de nuestros mods y de los materiales utilizados en este Sitio.',
         s1h: '1. Nuestros mods',
-        s1p: 'Nuestros dos mods actuales se publican bajo la licencia MIT. Esta licencia permite a cualquiera usar, copiar, modificar y distribuir el software, siempre que se incluya el aviso de copyright y el aviso de permiso en todas las copias o partes sustanciales del software. El código fuente de MotionCraft está disponible públicamente en GitHub, donde cualquiera puede aportar animaciones y mejoras.',
+        s1p: 'AetherTune se publica bajo la licencia MIT. Esta licencia permite a cualquiera usar, copiar, modificar y distribuir el software, siempre que se incluya el aviso de copyright y el aviso de permiso en todas las copias o partes sustanciales del software.',
         tableProject: 'Proyecto',
         tableLicense: 'Licencia',
         tableListing: 'Enlaces oficiales',
         s1p2: 'Los iconos y capturas que aparecen en este Sitio proceden de los materiales oficiales de cada proyecto. El texto completo de la licencia está disponible en el repositorio y en la ficha de cada proyecto.',
         s2h: '2. Dependencias y software compatible',
-        s2p: 'Nuestros mods están diseñados para software de terceros y no están afiliados a sus autores. AetherTune requiere Sodium y Fabric API, es compatible con NeoForge y puede detectar mods compatibles como Sodium Extra, ImmediatelyFast, EntityCulling, More Culling, Dynamic FPS, ModernFix y Lithium. MotionCraft requiere Fabric Loader, Fabric API y Java 25. Los nombres y logotipos de estos proyectos pertenecen a sus respectivos autores y su uso se rige por sus propias licencias.',
+        s2p: 'Nuestros mods están diseñados para software de terceros y no están afiliados a sus autores. AetherTune requiere Sodium y Fabric API, es compatible con NeoForge y puede detectar mods compatibles como Sodium Extra, ImmediatelyFast, EntityCulling, More Culling, Dynamic FPS, ModernFix y Lithium. Los nombres y logotipos de estos proyectos pertenecen a sus respectivos autores y su uso se rige por sus propias licencias.',
         s3h: '3. Fuentes tipográficas',
         s3p: 'Este Sitio utiliza las tipografías Bricolage Grotesque e Instrument Sans, ambas distribuidas bajo la SIL Open Font License 1.1. Se alojan en el propio Sitio y los textos de la licencia se incluyen junto a los archivos de fuentes.',
         s4h: '4. Iconos',
         s4p: 'Los iconos de la interfaz de este Sitio son dibujos SVG originales creados para FATOs. No se utiliza ni requiere ninguna biblioteca de iconos de terceros.',
         s5h: '5. Imágenes y recursos de marca',
-        s5p: 'El logotipo de FATOs, las imágenes del equipo y los iconos de los mods fueron proporcionados por FATOs o pertenecen a sus respectivos proyectos. Las capturas de AetherTune proceden de la galería oficial del mod en Modrinth. La imagen de la secuencia de título de MotionCraft forma parte del material promocional oficial del proyecto.',
+        s5p: 'El logotipo de FATOs, las imágenes del equipo y los iconos de los mods fueron proporcionados por FATOs o pertenecen a sus respectivos proyectos. Las capturas de AetherTune proceden de la galería oficial del mod en Modrinth.',
         s6h: '6. Marcas registradas',
         s6p: 'Minecraft es una marca registrada de Mojang Synergies AB. FATOs no está afiliado a Mojang ni a Microsoft. El resto de marcas mencionadas en este Sitio pertenecen a sus respectivos propietarios y se utilizan únicamente con fines de identificación.',
         s7h: '7. Contacto',

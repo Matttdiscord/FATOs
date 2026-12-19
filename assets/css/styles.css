@@ -744,7 +744,6 @@ main:focus { outline: none; }
 .float-card__status--soon { background: #FCEFD2; color: #7A5200; }
 .float-card__status--soon .dot { background: #D08F12; }
 .float-card--at { top: 7%; right: 5%; }
-.float-card--mc { bottom: 7%; left: 5%; animation-delay: -3.2s; animation-duration: 8s; }
 
 @keyframes floatY {
   0%, 100% { transform: translateY(-7px) rotate(-1.2deg); }
@@ -2323,7 +2322,6 @@ main:focus { outline: none; }
   .float-card__body span { font-size: .68rem; }
   .float-card__status { margin-left: 0; padding: 3px 7px; font-size: .62rem; }
   .float-card--at { top: 5%; right: 4%; }
-  .float-card--mc { bottom: 5%; left: 4%; }
   .hero__points { gap: 8px 16px; }
   .bento { gap: 14px; }
   .bento-card { border-radius: 24px; }
